@@ -14,7 +14,7 @@
 
 ### Stats
 
-<img src="assets/trophies.svg" width="840" align="top" alt="Totals for tools, stars, contributions, pull requests, issues and best day"><br>
+<img src="assets/trophies.svg" width="840" align="top" alt="Totals for tools, stars, contributions, releases, languages and best day"><br>
 <img src="assets/skyline.svg" width="840" align="top" alt="Contribution skyline for the last 26 weeks"><br>
 <img src="assets/streak.svg" width="420" align="top" alt="Current and longest contribution streak"><img src="assets/languages.svg" width="420" align="top" alt="Most used languages"><br>
 <img src="assets/stars.svg" width="420" align="top" alt="Star history"><img src="assets/activity.svg" width="420" align="top" alt="Contributions over the last 30 days"><br>

@@ -4,10 +4,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const query = `{ user(login: "neonekki") {
   createdAt
-  pullRequests { totalCount }
-  issues { totalCount }
   repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
-    nodes { name stargazerCount latestRelease { tagName } languages(first: 10) { edges { size node { name } } } }
+    nodes { name stargazerCount latestRelease { tagName } releases { totalCount } languages(first: 10) { edges { size node { name } } } }
   }
   contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } }
 } }`;
@@ -157,8 +155,8 @@ for (const [name, a, b, d] of small)
     ["tools", tools.length, "M14.500 6.500a4 4 0 0 0-5 5L4 17l3 3 5.500-5.500a4 4 0 0 0 5-5L15 12l-3-3z"],
     ["stars", stars, "M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1.100 5.900L12 16.800l-5.300 2.900 1.100-5.900L3.500 9.700l5.900-.8z"],
     ["contributions", calendar.totalContributions, "M3 12h5M16 12h5M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"],
-    ["pull requests", user.pullRequests.totalCount, "M6 8v13M6 3a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5M18 16a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5M18 16V9a3 3 0 0 0-3-3h-3M14 3.500L11.500 6 14 8.500"],
-    ["issues", user.issues.totalCount, "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11.500v1"],
+    ["releases", tools.reduce((n, r) => n + r.releases.totalCount, 0), "M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"],
+    ["languages", langs.length, "M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 5l-3 14"],
     ["best day", best, "M12 3c1 4 5 5.500 5 10.500a5 5 0 0 1-10 0c0-2 1-3 2-4 .3 1.500 1 2.200 1.800 2.500C10.500 9 11 6 12 3z"],
   ];
   const w = 830 / items.length;
@@ -253,4 +251,4 @@ for (const still of [false, true]) {
   card(still ? "snake-still" : "snake", 840, 158, "Snake eating the contribution graph", cells + body);
 }
 
-console.log({ tools: tools.length, stars, contributions: calendar.totalContributions, prs: user.pullRequests.totalCount, issues: user.issues.totalCount, streak });
+console.log({ tools: tools.length, stars, contributions: calendar.totalContributions, streak });
