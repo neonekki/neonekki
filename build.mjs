@@ -97,7 +97,7 @@ const allBytes = langs.reduce((n, l) => n + l[1], 0);
   const says = ["Tools for what Windows should already do.", "Small, native and open source.", "Found a bug? Open an issue."];
   const each = 5, total = says.length * each;
   const typed = says.map((s, i) => `<g class="say" style="animation-delay:${i * each}s"><clipPath id="t${i}"><rect class="type" style="animation-delay:${i * each}s" x="40" y="268" width="${(s.length * 8.4).toFixed(1)}" height="24"/></clipPath>${t(40, 285, s, { size: 14, fill: "#fff", extra: `clip-path="url(#t${i})"` })}</g>`).join("");
-  card("terminal", 840, 324, "Terminal: " + rows.map((r) => `${r[0]} ${r[1]}, ${r[2]} ${r[3]}`).join(", "),
+  card("fetch", 840, 324, "Terminal: " + rows.map((r) => `${r[0]} ${r[1]}, ${r[2]} ${r[3]}`).join(", "),
     `<rect width="830" height="38" fill="#0b0b0b"/><path d="M0 38.5H830" stroke="#1f1f1f"/>` +
     t(20, 24, "neonekki@github", { fill: "#fff", bold: true }) + t(148, 24, "~", {}) +
     `<path d="M722 19.5h10M759.500 14.500h9v9h-9zM796 14.500l9.500 9.500m0-9.500l-9.500 9.500" fill="none" stroke="#8c8c8c"/>` +

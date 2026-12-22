@@ -2,7 +2,7 @@
 
 ![Discord: @neonekki](https://img.shields.io/badge/discord-%40neonekki-1f1f1f?style=for-the-badge&logo=discord&logoColor=white) ![Profile views](https://komarev.com/ghpvc/?username=neonekki&style=for-the-badge&color=1f1f1f&label=views)
 
-<img src="assets/terminal.svg" width="840" align="top" alt="Terminal card: 11 public Windows tools in C++, C# and TypeScript. Currently building NeonTools. Discord @neonekki.">
+<img src="assets/fetch.svg" width="840" align="top" alt="Terminal card: 11 public Windows tools in C++, C# and TypeScript. Currently building NeonTools. Discord @neonekki.">
 
 ### Projects
 
