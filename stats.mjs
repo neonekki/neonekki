@@ -4,7 +4,7 @@ import { writeFileSync } from "node:fs";
 
 const query = `{ user(login: "neonekki") {
   repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
-    nodes { name stargazerCount stargazers(first: 100) { edges { starredAt } } }
+    nodes { name stargazerCount }
   }
   contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } } }
 } }`;
@@ -31,7 +31,17 @@ const area = (points, bottom) => {
 };
 const date = (t) => new Date(t).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
 
-const stars = repos.flatMap((r) => r.stargazers.edges.map((e) => Date.parse(e.starredAt))).sort((a, b) => a - b);
+// REST, because the Actions token may not read other repos' stargazers through GraphQL.
+const stars = [];
+for (const r of repos.filter((r) => r.stargazerCount)) {
+  // shortcut: first 100 stars per repo, paginate once a repo passes that
+  const list = await fetch(`https://api.github.com/repos/neonekki/${r.name}/stargazers?per_page=100`, {
+    headers: { accept: "application/vnd.github.star+json", authorization: `Bearer ${process.env.GITHUB_TOKEN}` },
+  });
+  assert(list.ok, `stargazers ${r.name}: ${list.status}`);
+  stars.push(...(await list.json()).map((e) => Date.parse(e.starred_at)));
+}
+stars.sort((a, b) => a - b);
 if (stars.length) {
   const start = stars[0] - 864e5, span = Date.now() - start;
   const at = (t, n) => [24 + ((t - start) / span) * 422, 200 - (n / stars.length) * 130];
