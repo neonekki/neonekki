@@ -7,7 +7,7 @@ Hey, I'm neonekki. I make small Windows tools for the things Windows should alre
 - 🪟 Native apps in C++ and C#, built to be light
 - 🔧 Into tweaking: resolutions, power plans, BIOS settings, the taskbar
 - 🚧 Currently building [NeonTools](https://github.com/neonekki/NeonTools)
-- 💬 Found a bug or want a feature? Open an issue
+- 💬 Found a bug or want a feature? Open an issue, or message me on Discord: `@neonekki`
 
 <p align="center">
 <img src="https://img.shields.io/badge/C%2B%2B-30363d?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
