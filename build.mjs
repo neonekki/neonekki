@@ -85,7 +85,7 @@ const allBytes = langs.reduce((n, l) => n + l[1], 0);
 {
   const rows = [
     ["os", "Windows 11", "tools", `${tools.length} public`],
-    ["location", "Kosovo", "stars", fmt(stars)],
+    ["location", "localhost", "stars", fmt(stars)],
     ["uptime", `${Math.floor(months / 12)} years, ${months % 12} months`, "contributions", `${fmt(calendar.totalContributions)} in 12 months`],
     ["languages", "C++, C#, TypeScript", "streak", `${streak.current} days`],
     ["ui", "WinUI 3, WPF, Win32", "building", "NeonTools"],
