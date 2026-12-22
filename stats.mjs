@@ -1,6 +1,6 @@
 // Redraws the graphs in assets/ from the public GitHub data of one user.
 import assert from "node:assert";
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 
 const query = `{ user(login: "neonekki") {
   repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
@@ -31,17 +31,13 @@ const area = (points, bottom) => {
 };
 const date = (t) => new Date(t).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
 
-// REST, because the Actions token may not read other repos' stargazers through GraphQL.
-const stars = [];
-for (const r of repos.filter((r) => r.stargazerCount)) {
-  // shortcut: first 100 stars per repo, paginate once a repo passes that
-  const list = await fetch(`https://api.github.com/repos/neonekki/${r.name}/stargazers?per_page=100`, {
-    headers: { accept: "application/vnd.github.star+json", authorization: `Bearer ${process.env.GITHUB_TOKEN}` },
-  });
-  assert(list.ok, `stargazers ${r.name}: ${list.status}`);
-  stars.push(...(await list.json()).map((e) => Date.parse(e.starred_at)));
-}
-stars.sort((a, b) => a - b);
+// The Actions token can't read star dates, so they are kept in stars.json and new stars are dated when first seen.
+const history = JSON.parse(readFileSync("stars.json", "utf8"));
+const total = repos.reduce((n, r) => n + r.stargazerCount, 0);
+while (history.length < total) history.push(new Date().toISOString());
+history.length = total;
+writeFileSync("stars.json", JSON.stringify(history, null, 1) + "\n");
+const stars = history.map((t) => Date.parse(t));
 if (stars.length) {
   const start = stars[0] - 864e5, span = Date.now() - start;
   const at = (t, n) => [24 + ((t - start) / span) * 422, 200 - (n / stars.length) * 130];
