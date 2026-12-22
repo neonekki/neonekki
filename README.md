@@ -1,63 +1,23 @@
-<img src="assets/banner.svg" width="100%" alt="neonekki: small, fast Windows tools">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><img src="assets/hero.webp" width="840" align="top" alt="neonekki: small, fast, native tools for Windows"></picture>
 
-## About me
+![Discord: @neonekki](https://img.shields.io/badge/discord-%40neonekki-1f1f1f?style=for-the-badge&logo=discord&logoColor=white) ![Profile views](https://komarev.com/ghpvc/?username=neonekki&style=for-the-badge&color=1f1f1f&label=views)
 
-Hey, I'm neonekki. I make small Windows tools for the things Windows should already do.
+<img src="assets/terminal.svg" width="840" align="top" alt="Terminal card: 11 public Windows tools in C++, C# and TypeScript, from Kosovo. Currently building NeonTools. Discord @neonekki.">
 
-- 🪟 Native apps in C++ and C#, built to be light
-- 🔧 Into tweaking: resolutions, power plans, BIOS settings, the taskbar
-- 🚧 Currently building [NeonTools](https://github.com/neonekki/NeonTools)
-- 💬 Found a bug or want a feature? Open an issue, or message me on Discord: `@neonekki`
+### Projects
 
-<p align="center">
-<img src="https://img.shields.io/badge/C%2B%2B-30363d?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/C%23-30363d?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
-<img src="https://img.shields.io/badge/WinUI%203-30363d?style=for-the-badge" alt="WinUI 3">
-<img src="https://img.shields.io/badge/Win32-30363d?style=for-the-badge" alt="Win32">
-<img src="https://img.shields.io/badge/TypeScript-30363d?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Batch-30363d?style=for-the-badge" alt="Batch">
-</p>
+<a href="https://github.com/neonekki/NeonTools"><img src="assets/NeonTools.svg" width="840" align="top" alt="NeonTools (alpha): Start menu, screenshots and taskbar styling in one tray icon"></a><br>
+<a href="https://github.com/neonekki/ResolutionHub"><img src="assets/ResolutionHub.svg" width="420" align="top" alt="ResolutionHub: custom and scaled resolutions, built on CRU and SRE by ToastyX"></a><a href="https://github.com/neonekki/SwiftRes"><img src="assets/SwiftRes.svg" width="420" align="top" alt="SwiftRes: switch resolution from the desktop right-click menu"></a><br>
+<a href="https://github.com/neonekki/FlipModelSwitcher"><img src="assets/FlipModelSwitcher.svg" width="420" align="top" alt="FlipModelSwitcher: choose how each fullscreen game presents its frames"></a><a href="https://github.com/neonekki/OpenNvramEditor"><img src="assets/OpenNvramEditor.svg" width="420" align="top" alt="OpenNvramEditor: edit AMI BIOS settings, with a review and a backup before every write"></a><br>
+<a href="https://github.com/neonekki/AnticheatManager"><img src="assets/AnticheatManager.svg" width="280" align="top" alt="AnticheatManager: one-click profiles for VBS, BIOS and anticheats"></a><a href="https://github.com/neonekki/TaskbarLite"><img src="assets/TaskbarLite.svg" width="280" align="top" alt="TaskbarLite: transparent taskbar for Windows 11"></a><a href="https://github.com/neonekki/PowerPlanHub"><img src="assets/PowerPlanHub.svg" width="280" align="top" alt="PowerPlanHub: edit, compare and import Windows power plans"></a><br>
+<a href="https://github.com/neonekki/PowerPlanImporter"><img src="assets/PowerPlanImporter.svg" width="280" align="top" alt="PowerPlanImporter: imports power plans that fail after updates"></a><a href="https://github.com/neonekki/NvidiaControlPanelOnDemand"><img src="assets/NvidiaControlPanelOnDemand.svg" width="280" align="top" alt="NvidiaControlPanelOnDemand: NVIDIA services run only while the panel is open"></a><a href="https://github.com/neonekki/opencode-token-hud"><img src="assets/opencode-token-hud.svg" width="280" align="top" alt="opencode-token-hud: token status band for OpenCode Desktop"></a>
 
-## Featured projects
+### Stats
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/neonekki/NeonTools"><img src="assets/NeonTools.svg" width="100%" alt="NeonTools"></a>
-<h3><a href="https://github.com/neonekki/NeonTools">NeonTools</a></h3>
-<p>Start menu, screenshots and taskbar styling in one tray icon.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/neonekki/ResolutionHub"><img src="assets/ResolutionHub.svg" width="100%" alt="ResolutionHub"></a>
-<h3><a href="https://github.com/neonekki/ResolutionHub">ResolutionHub</a></h3>
-<p>Custom and scaled resolutions in one portable exe. Built on ToastyX’s CRU and SRE.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/neonekki/AnticheatManager"><img src="assets/AnticheatManager.svg" width="100%" alt="AnticheatManager"></a>
-<h3><a href="https://github.com/neonekki/AnticheatManager">AnticheatManager</a></h3>
-<p>One-click profiles for BIOS virtualization, VBS and anticheats.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/neonekki/OpenNvramEditor"><img src="assets/OpenNvramEditor.svg" width="100%" alt="OpenNvramEditor"></a>
-<h3><a href="https://github.com/neonekki/OpenNvramEditor">OpenNvramEditor</a></h3>
-<p>Edit AMI BIOS NVRAM settings, with backup and checks before writing.</p>
-</td>
-</tr>
-</table>
+<img src="assets/trophies.svg" width="840" align="top" alt="Totals for tools, stars, contributions, pull requests, issues and best day"><br>
+<img src="assets/skyline.svg" width="840" align="top" alt="Contribution skyline for the last 26 weeks"><br>
+<img src="assets/streak.svg" width="420" align="top" alt="Current and longest contribution streak"><img src="assets/languages.svg" width="420" align="top" alt="Most used languages"><br>
+<img src="assets/stars.svg" width="420" align="top" alt="Star history"><img src="assets/activity.svg" width="420" align="top" alt="Contributions over the last 30 days"><br>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/snake-still.svg"><img src="assets/snake.svg" width="840" align="top" alt="Snake eating the contribution graph"></picture>
 
-## More tools
-
-- [TaskbarLite](https://github.com/neonekki/TaskbarLite) - Transparent Windows 11 taskbar
-- [PowerPlanHub](https://github.com/neonekki/PowerPlanHub) - Power plan manager
-- [SwiftRes](https://github.com/neonekki/SwiftRes) - Right-click resolution switcher
-- [FlipModelSwitcher](https://github.com/neonekki/FlipModelSwitcher) - Per-game flip model switcher
-- [PowerPlanImporter](https://github.com/neonekki/PowerPlanImporter) - Imports power plans that fail after updates
-- [NvidiaControlPanelOnDemand](https://github.com/neonekki/NvidiaControlPanelOnDemand) - NVIDIA services run only while the panel is open
-- [opencode-token-hud](https://github.com/neonekki/opencode-token-hud) - Token status bar for OpenCode Desktop
-
-## Stats
-
-<img src="assets/stars.svg" width="49%" alt="Total stars over time"> <img src="assets/top.svg" width="49%" alt="Stars per project">
-<img src="assets/activity.svg" width="100%" alt="Daily contributions over the last 30 days">
+<sub>Cards are drawn by <a href="build.mjs">build.mjs</a> and refresh daily.</sub>
